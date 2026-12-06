@@ -1,451 +1,423 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "06-Dec-2026",
-  "note": "xGridUp video sources. Edit and push; the app picks up changes within hours.",
+  "note": "xGridUp video sources. youtubeID is an 11-character video ID or a UC channel ID (the channel's current live stream). Sorted by type, then country, then name.",
+  "news": [
+    {
+      "name": "C5N",
+      "country": "AR",
+      "youtubeID": "UCFgk2Q2mVO1BklRQhSv6p0w"
+    },
+    {
+      "name": "Todo Noticias",
+      "country": "AR",
+      "youtubeID": "UCj6PcyLvpnIRT_2W_mwa9Aw"
+    },
+    {
+      "name": "ABC News Australia",
+      "country": "AU",
+      "youtubeID": "UCVgO39Bk5sMo66-6o6Spn6Q"
+    },
+    {
+      "name": "Somoy TV",
+      "country": "BD",
+      "youtubeID": "UCxHoBXkY88Tb8z1Ssj6CWsQ"
+    },
+    {
+      "name": "CNN Brasil",
+      "country": "BR",
+      "youtubeID": "caWnFZaohV0"
+    },
+    {
+      "name": "CBC News",
+      "country": "CA",
+      "youtubeID": "UCuFFtHWoLl5fauMMD5Ww2jA"
+    },
+    {
+      "name": "24 Horas",
+      "country": "CL",
+      "youtubeID": "Le72IKRy5aE"
+    },
+    {
+      "name": "CGTN",
+      "country": "CN",
+      "youtubeID": "UCgrNz-aDmcr2uuto8_DL2jg"
+    },
+    {
+      "name": "NTN24",
+      "country": "CO",
+      "youtubeID": "UCEJs1fTF3KszRJGxJY14VrA"
+    },
+    {
+      "name": "Africanews",
+      "country": "CG",
+      "youtubeID": "UC1_E8NeF5QHY2dtdLRBCCLA"
+    },
+    {
+      "name": "AlQahera News",
+      "country": "EG",
+      "youtubeID": "UCktyejXTxWaKfrgp1Oq7CMQ"
+    },
+    {
+      "name": "Euronews",
+      "country": "FR",
+      "youtubeID": "UCSrZ3UV4jOidv8ppoVuvW9Q"
+    },
+    {
+      "name": "France24",
+      "country": "FR",
+      "youtubeID": "UCQfwfsi5VrQ8yKZ-UWmAEFg"
+    },
+    {
+      "name": "DW News",
+      "country": "DE",
+      "youtubeID": "UCknLrEdhRCp1aegoMqRaCZg"
+    },
+    {
+      "name": "WELT",
+      "country": "DE",
+      "youtubeID": "UCZMsvbAhhRblVGXmEXW8TSA"
+    },
+    {
+      "name": "Aaj Tak",
+      "country": "IN",
+      "youtubeID": "UCt4t-jeY85JegMlZ-E5UWtA"
+    },
+    {
+      "name": "India Today",
+      "country": "IN",
+      "youtubeID": "UCYPvAwZP8pZhSMW8qs7cVCw"
+    },
+    {
+      "name": "NDTV",
+      "country": "IN",
+      "youtubeID": "UCZFMm1mMw0F81Z37aaEzTUA"
+    },
+    {
+      "name": "WION",
+      "country": "IN",
+      "youtubeID": "UC_gUM8rL-Lrg6O3adPW9K1g"
+    },
+    {
+      "name": "Kompas TV",
+      "country": "ID",
+      "youtubeID": "UC5BMIWZe9isJXLZZWPWvBlg"
+    },
+    {
+      "name": "Metro TV",
+      "country": "ID",
+      "youtubeID": "UCzl0OrB3-ehunyotIQvK77A"
+    },
+    {
+      "name": "i24NEWS English",
+      "country": "IL",
+      "youtubeID": "UCvHDpsWKADrDia0c99X37vg"
+    },
+    {
+      "name": "NHK World",
+      "country": "JP",
+      "youtubeID": "UCSPEjw8F2nQDtmUKPFNF7_A"
+    },
+    {
+      "name": "Roya News",
+      "country": "JO",
+      "youtubeID": "UCsDQbVxQjBuFOa98vxRlbVQ"
+    },
+    {
+      "name": "K24 TV",
+      "country": "KE",
+      "youtubeID": "UCt3SE-Mvs3WwP7UW-PiFdqQ"
+    },
+    {
+      "name": "Astro Awani",
+      "country": "MY",
+      "youtubeID": "UC5dYmq91e5_g54krpO06NJw"
+    },
+    {
+      "name": "N+ Foro TV",
+      "country": "MX",
+      "youtubeID": "UCUsm-fannqOY02PNN67C0KA"
+    },
+    {
+      "name": "Channels Television",
+      "country": "NG",
+      "youtubeID": "UCEXGDNclvmg6RW0vipJYsTQ"
+    },
+    {
+      "name": "TVC News Nigeria",
+      "country": "NG",
+      "youtubeID": "UCgp4A6I8LCWrhUzn-5SbKvA"
+    },
+    {
+      "name": "ARY News",
+      "country": "PK",
+      "youtubeID": "UCMmpLL2ucRHAXbNHiCPyIyg"
+    },
+    {
+      "name": "Geo News",
+      "country": "PK",
+      "youtubeID": "UC_vt34wimdCzdkrzVejwX9g"
+    },
+    {
+      "name": "RPP Noticias",
+      "country": "PE",
+      "youtubeID": "UC5j8-2FT0ZMMBkmK72R4aeA"
+    },
+    {
+      "name": "DZRH News",
+      "country": "PH",
+      "youtubeID": "UCcTiBX8js_djhSSlmJRI99A"
+    },
+    {
+      "name": "TVP Info",
+      "country": "PL",
+      "youtubeID": "UCzQZbOb86WvhOPoR7jgAfsA"
+    },
+    {
+      "name": "Al Jazeera Arabic",
+      "country": "QA",
+      "youtubeID": "UCfiwzLy-8yKzIbsmZTzxDgw"
+    },
+    {
+      "name": "Al Jazeera English",
+      "country": "QA",
+      "youtubeID": "UCNye-wNBqNL5ZzHSJj3l8Bg"
+    },
+    {
+      "name": "Al Ekhbariya",
+      "country": "SA",
+      "youtubeID": "UCV01ajGl6nt09h40iDoHDNg"
+    },
+    {
+      "name": "CNA",
+      "country": "SG",
+      "youtubeID": "UC83jt4dlz1Gjl58fzQrrKZg"
+    },
+    {
+      "name": "Arirang TV",
+      "country": "KR",
+      "youtubeID": "UC-PHIZjV-oX8H7zD1cCN2NQ"
+    },
+    {
+      "name": "RTVE Noticias",
+      "country": "ES",
+      "youtubeID": "UC7QZIf0dta-XPXsp9Hv4dTw"
+    },
+    {
+      "name": "Hiru News",
+      "country": "LK",
+      "youtubeID": "UCckltLEhFLv8Xz_lQhYfwmg"
+    },
+    {
+      "name": "TVBS News",
+      "country": "TW",
+      "youtubeID": "UC5nwNW4KdC0SzrhF9BXEYOQ"
+    },
+    {
+      "name": "TRT World",
+      "country": "TR",
+      "youtubeID": "UC7fWeaHhqgM4Ry-RMpM2YYw"
+    },
+    {
+      "name": "Espreso TV",
+      "country": "UA",
+      "youtubeID": "lC65tXZ2TpQ"
+    },
+    {
+      "name": "Al Arabiya",
+      "country": "AE",
+      "youtubeID": "UCahpxixMCwoANAftn6IxkTg"
+    },
+    {
+      "name": "Al Hadath",
+      "country": "AE",
+      "youtubeID": "UCrj5BGAhtWxDfqbza9T9hqA"
+    },
+    {
+      "name": "Sky News Arabia",
+      "country": "AE",
+      "youtubeID": "ppgTP8xQQsM"
+    },
+    {
+      "name": "GB News",
+      "country": "GB",
+      "youtubeID": "UC0vn8ISa4LKMunLbzaXLnOQ"
+    },
+    {
+      "name": "Sky News",
+      "country": "GB",
+      "youtubeID": "UCoMdktPbSTixAyNGwb-UYkQ"
+    },
+    {
+      "name": "TalkTV",
+      "country": "GB",
+      "youtubeID": "UCm0yTweyAa0PwEIp0l3N_gA"
+    },
+    {
+      "name": "ABC News Live",
+      "country": "US",
+      "youtubeID": "UCBi2mrWuNuyYy4gbM6fU18Q"
+    },
+    {
+      "name": "Bloomberg Television",
+      "country": "US",
+      "youtubeID": "UCIALMKvObZNtJ6AmdCLP7Lg"
+    },
+    {
+      "name": "Fox News",
+      "country": "US",
+      "youtubeID": "UCXIJgqnII2ZOINSWNOGFThA"
+    },
+    {
+      "name": "NBC News Now",
+      "country": "US",
+      "youtubeID": "UCeY0bbntWzzVIaj2z3QigXg"
+    }
+  ],
   "webcams": [
     {
-      "name": "Dubai City Center & Burj Khalifa",
-      "location": "Dubai, UAE",
-      "country": "AE",
-      "videoID": "oi6dni6LFCk"
+      "name": "Sydney Harbour (Opera House & Bridge)",
+      "location": "Sydney, Australia",
+      "country": "AU",
+      "youtubeID": "UCLav_kTu9PmAEChvGyrPbhQ"
     },
     {
       "name": "Am Himmel",
       "location": "Vienna, Austria",
       "country": "AT",
-      "videoID": "omcPYHHDNyQ"
-    },
-    {
-      "name": "Sydney Harbour (Opera House & Bridge)",
-      "location": "Sydney, Australia",
-      "country": "AU",
-      "videoID": "5uZa3-RMFos"
+      "youtubeID": "UC8mM8VHZGjdVMldeowGb2Bw"
     },
     {
       "name": "Town Hall (Grote Markt)",
       "location": "Sint-Niklaas, Belgium",
       "country": "BE",
-      "videoID": "7gOLLJGudNo"
-    },
-    {
-      "name": "Copacabana Beach (Posto 6)",
-      "location": "Rio de Janeiro, Brazil",
-      "country": "BR",
-      "videoID": "IhGNK_hImLs"
+      "youtubeID": "UCAFBsuz-BuuSGW4qmMv4suQ"
     },
     {
       "name": "Niagara Falls",
       "location": "Niagara Falls, Canada/USA",
       "country": "CA",
-      "videoID": "qx7gry390YA"
-    },
-    {
-      "name": "Lucerne Old Town (Hauptpost Tower)",
-      "location": "Lucerne, Switzerland",
-      "country": "CH",
-      "videoID": "QIt1FaDMnQc"
+      "youtubeID": "qx7gry390YA"
     },
     {
       "name": "Prague Main Station",
       "location": "Prague, Czech Republic",
       "country": "CZ",
-      "videoID": "tmlE1ct0cYk"
+      "youtubeID": "tmlE1ct0cYk"
     },
     {
       "name": "Wildlife in the Forest",
       "location": "Denmark",
       "country": "DK",
-      "videoID": "F0GOOP82094"
-    },
-    {
-      "name": "Gran Vía (Traffic Camera)",
-      "location": "Vigo, Spain",
-      "country": "ES",
-      "videoID": "KmcLujr7PU0"
-    },
-    {
-      "name": "Eiffel Tower",
-      "location": "Paris, France",
-      "country": "FR",
-      "videoID": "OzYp4NRZlwQ"
-    },
-    {
-      "name": "Window in Athens (Ymittos)",
-      "location": "Athens, Greece",
-      "country": "GR",
-      "videoID": "TuKopgOES-8"
-    },
-    {
-      "name": "The Peak",
-      "location": "Hong Kong",
-      "country": "HK",
-      "videoID": "y5haLXvBOMs"
+      "youtubeID": "F0GOOP82094"
     },
     {
       "name": "Budapest Zoo (Elephant Enclosure)",
       "location": "Budapest, Hungary",
       "country": "HU",
-      "videoID": "i3kmj2b8zkA"
+      "youtubeID": "i3kmj2b8zkA"
     },
     {
       "name": "Bukit Jimbaran Panorama",
       "location": "Bali, Indonesia",
       "country": "ID",
-      "videoID": "L1duJDAqbJY"
+      "youtubeID": "UCjc3XanPPTV1Ar1ec6ElXTg"
     },
     {
       "name": "Dublin (Temple Bar)",
       "location": "Dublin, Ireland",
       "country": "IE",
-      "videoID": "3nyPER2kzqk"
-    },
-    {
-      "name": "Western Wall",
-      "location": "Jerusalem, Israel",
-      "country": "IL",
-      "videoID": "77akujLn4k8"
+      "youtubeID": "3nyPER2kzqk"
     },
     {
       "name": "Grand Canal",
       "location": "Venice, Italy",
       "country": "IT",
-      "videoID": "r8N6IsoIkTk"
+      "youtubeID": "r8N6IsoIkTk"
     },
     {
       "name": "Shibuya Crossing",
       "location": "Tokyo, Japan",
       "country": "JP",
-      "videoID": "dfVK7ld38Ys"
-    },
-    {
-      "name": "Hangang River (Banpo Bridge)",
-      "location": "Seoul, South Korea",
-      "country": "KR",
-      "videoID": "RVvYQghFCXk"
-    },
-    {
-      "name": "Zocalo (Plaza de la Constitucion)",
-      "location": "Mexico City, Mexico",
-      "country": "MX",
-      "videoID": "rE6JuG6WSzI"
+      "youtubeID": "dfVK7ld38Ys"
     },
     {
       "name": "Dam Square",
       "location": "Amsterdam, Netherlands",
       "country": "NL",
-      "videoID": "Gd9d4q6WvUY"
+      "youtubeID": "UCWsoep0hJKhGbYosMeQIyXA"
     },
     {
       "name": "Oslo Skyline (Holmenkollen)",
       "location": "Oslo, Norway",
       "country": "NO",
-      "videoID": "faKBmRq0lYg"
-    },
-    {
-      "name": "Auckland Harbour & Skyline",
-      "location": "Auckland, New Zealand",
-      "country": "NZ",
-      "videoID": "PaLDpyFxpXE"
+      "youtubeID": "faKBmRq0lYg"
     },
     {
       "name": "Agdao Street View",
       "location": "Davao City, Philippines",
       "country": "PH",
-      "videoID": "DSRm7V_bsm8"
+      "youtubeID": "DSRm7V_bsm8"
     },
     {
       "name": "Tatra Mountain Resorts",
       "location": "Zakopane region, Poland",
       "country": "PL",
-      "videoID": "W3Y2T66t--Y"
-    },
-    {
-      "name": "Lisbon Cityscape",
-      "location": "Lisbon, Portugal",
-      "country": "PT",
-      "videoID": "MTczfN3ANUM"
+      "youtubeID": "W3Y2T66t--Y"
     },
     {
       "name": "Senate Square (Bronze Horseman)",
       "location": "St. Petersburg, Russia",
       "country": "RU",
-      "videoID": "kjem5-kanuc"
-    },
-    {
-      "name": "Riddarfjärden (DN-Skrapan)",
-      "location": "Stockholm, Sweden",
-      "country": "SE",
-      "videoID": "agY6ZaM1G_o"
-    },
-    {
-      "name": "Marina Bay",
-      "location": "Singapore",
-      "country": "SG",
-      "videoID": "LNwekhJQTuc"
+      "youtubeID": "kjem5-kanuc"
     },
     {
       "name": "High & Low Tatras Panorama",
       "location": "Slovakia",
       "country": "SK",
-      "videoID": "6V39eDpTyas"
-    },
-    {
-      "name": "Sukhumvit Road (Soi 11)",
-      "location": "Bangkok, Thailand",
-      "country": "TH",
-      "videoID": "UemFRPrl1hk"
-    },
-    {
-      "name": "Brooks Falls Brown Bears",
-      "location": "Katmai National Park, USA",
-      "country": "US",
-      "videoID": "EwTH5yY7Mks"
-    },
-    {
-      "name": "Chicago Skydeck",
-      "location": "Chicago, USA",
-      "country": "US",
-      "videoID": "O0UGT7AT3aw"
-    },
-    {
-      "name": "Times Square",
-      "location": "New York, USA",
-      "country": "US",
-      "videoID": "z-jYdOIKcTQ"
+      "youtubeID": "6V39eDpTyas"
     },
     {
       "name": "Table Mountain & Bloubergstrand Beach",
       "location": "Cape Town, South Africa",
       "country": "ZA",
-      "videoID": "vOLCjL4kv-w"
+      "youtubeID": "UCLaxio5CTbT1gl5i8FB2-yw"
+    },
+    {
+      "name": "Hangang River (Banpo Bridge)",
+      "location": "Seoul, South Korea",
+      "country": "KR",
+      "youtubeID": "UCQKQTgZJo3PlxA-9V1Z51XA"
+    },
+    {
+      "name": "Gran Vía (Traffic Camera)",
+      "location": "Vigo, Spain",
+      "country": "ES",
+      "youtubeID": "KmcLujr7PU0"
+    },
+    {
+      "name": "Riddarfjärden (DN-Skrapan)",
+      "location": "Stockholm, Sweden",
+      "country": "SE",
+      "youtubeID": "agY6ZaM1G_o"
+    },
+    {
+      "name": "Lucerne Old Town (Hauptpost Tower)",
+      "location": "Lucerne, Switzerland",
+      "country": "CH",
+      "youtubeID": "UCPXrtNyzerjndFhzPyJD7vA"
+    },
+    {
+      "name": "Sukhumvit Road (Soi 11)",
+      "location": "Bangkok, Thailand",
+      "country": "TH",
+      "youtubeID": "UemFRPrl1hk"
     },
     {
       "name": "Victoria Falls Waterhole",
       "location": "Victoria Falls, Zimbabwe",
       "country": "ZW",
-      "videoID": "f9uqHbXChno"
-    }
-  ],
-  "news": [
-    {
-      "name": "Al Arabiya",
-      "country": "AE",
-      "videoID": "n7eQejkXbnM"
-    },
-    {
-      "name": "Sky News Arabia",
-      "country": "AE",
-      "videoID": "ppgTP8xQQsM"
-    },
-    {
-      "name": "Todo Noticias",
-      "country": "AR",
-      "videoID": "cb12KmMMDJA"
-    },
-    {
-      "name": "ABC News Australia",
-      "country": "AU",
-      "videoID": "rbAdWPOR46A"
-    },
-    {
-      "name": "Somoy TV",
-      "country": "BD",
-      "videoID": "bqRBvWSkWsA"
-    },
-    {
-      "name": "CNN Brasil",
-      "country": "BR",
-      "videoID": "lVd7ywDSab0"
-    },
-    {
-      "name": "CBC News",
-      "country": "CA",
-      "videoID": "5vfaDsMhCF4"
-    },
-    {
-      "name": "Africanews",
-      "country": "CG",
-      "videoID": "NQjabLGdP5g"
-    },
-    {
-      "name": "24 Horas",
-      "country": "CL",
-      "videoID": "Le72IKRy5aE"
-    },
-    {
-      "name": "CGTN",
-      "country": "CN",
-      "videoID": "0i7n3r01L2U"
-    },
-    {
-      "name": "NTN24",
-      "country": "CO",
-      "videoID": "jwPDuxta-p0"
-    },
-    {
-      "name": "DW News",
-      "country": "DE",
-      "videoID": "LuKwFajn37U"
-    },
-    {
-      "name": "AlQahera News",
-      "country": "EG",
-      "videoID": "GpZUzH-h-Gs"
-    },
-    {
-      "name": "RTVE Noticias",
-      "country": "ES",
-      "videoID": "b4tE5aKhtlg"
-    },
-    {
-      "name": "Euronews",
-      "country": "FR",
-      "videoID": "pykpO5kQJ98"
-    },
-    {
-      "name": "France24",
-      "country": "FR",
-      "videoID": "HvZt-nh9sGg"
-    },
-    {
-      "name": "BBC News",
-      "country": "GB",
-      "videoID": "gmZyQy5P3Jk"
-    },
-    {
-      "name": "GB News",
-      "country": "GB",
-      "videoID": "uiYS67UzDCQ"
-    },
-    {
-      "name": "Sky News",
-      "country": "GB",
-      "videoID": "zfclEl6Ri_0"
-    },
-    {
-      "name": "Kompas TV",
-      "country": "ID",
-      "videoID": "719uHOp1cK0"
-    },
-    {
-      "name": "i24NEWS",
-      "country": "IL",
-      "videoID": "o15gGSz3ueM"
-    },
-    {
-      "name": "WION",
-      "country": "IN",
-      "videoID": "z05TMSGLP_M"
-    },
-    {
-      "name": "NHK World",
-      "country": "JP",
-      "videoID": "IimtbuqYIE8"
-    },
-    {
-      "name": "Citizen TV",
-      "country": "KE",
-      "videoID": "aBx3988qhvk"
-    },
-    {
-      "name": "NTV Kenya",
-      "country": "KE",
-      "videoID": "komF7PrjEjw"
-    },
-    {
-      "name": "Arirang TV",
-      "country": "KR",
-      "videoID": "hvVlyZ5GiE8"
-    },
-    {
-      "name": "YTN",
-      "country": "KR",
-      "videoID": "W5XhUJwjLYs"
-    },
-    {
-      "name": "N+ Foro TV",
-      "country": "MX",
-      "videoID": "p2AzyIEuFak"
-    },
-    {
-      "name": "Astro Awani",
-      "country": "MY",
-      "videoID": "pzCckPJqaVQ"
-    },
-    {
-      "name": "Channels Television",
-      "country": "NG",
-      "videoID": "7IvzYPBJgg8"
-    },
-    {
-      "name": "TVC News",
-      "country": "NG",
-      "videoID": "LwwTq6Id2Ek"
-    },
-    {
-      "name": "DZRH News",
-      "country": "PH",
-      "videoID": "VzS75VuvLxs"
-    },
-    {
-      "name": "ARY News",
-      "country": "PK",
-      "videoID": "5FW9ZVMR_7M"
-    },
-    {
-      "name": "TVP Info",
-      "country": "PL",
-      "videoID": "j8_rZu5ZqB8"
-    },
-    {
-      "name": "Al Jazeera English",
-      "country": "QA",
-      "videoID": "gCNeDWCI0vo"
-    },
-    {
-      "name": "Al Ekhbariya",
-      "country": "SA",
-      "videoID": "iw0YDBYgaUU"
-    },
-    {
-      "name": "CNA",
-      "country": "SG",
-      "videoID": "HzdJRZe-3to"
-    },
-    {
-      "name": "TRT World",
-      "country": "TR",
-      "videoID": "inJSphFFhaw"
-    },
-    {
-      "name": "TVBS News",
-      "country": "TW",
-      "videoID": "m_dhMSvUCIc"
-    },
-    {
-      "name": "Espreso TV",
-      "country": "UA",
-      "videoID": "2XMtW-7WAuY"
-    },
-    {
-      "name": "ABC News Live",
-      "country": "US",
-      "videoID": "AHT0jQDH8nM"
-    },
-    {
-      "name": "CBS News",
-      "country": "US",
-      "videoID": "C-fQFuaWcpA"
-    },
-    {
-      "name": "Fox News",
-      "country": "US",
-      "videoID": "VT0Rdf0t2Eo"
-    },
-    {
-      "name": "NBC News Now",
-      "country": "US",
-      "videoID": "d1w5o8mBGDU"
+      "youtubeID": "f9uqHbXChno"
     }
   ]
 }
